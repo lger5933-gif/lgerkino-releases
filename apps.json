@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.6.0",
+          "buildVersion": "17",
+          "date": "2026-12-06T18:12:27Z",
+          "localizedDescription": "Lgerkino v1.6.0 (Build 17) — GitHub Actions CI Run #17\n• feat(ios): v1.6.0 zero-hop direct CatPawOpen engine, iOS sandbox cwd/NODE_PATH EPERM fix, V8 compile cache, native health probe & msearch",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.6.0-b17/Lgerkino-v1.6.0-b17.ipa",
+          "size": 39142492,
+          "sha256": "2b1f36569542f26c25a403e82b333e267b5ec00f3291810ac2d815d4f0cb50f4",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "16",
           "date": "2026-12-06T17:42:29Z",
