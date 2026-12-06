@@ -23,6 +23,16 @@
       "versions": [
         {
           "version": "1.1.0",
+          "buildVersion": "10",
+          "date": "2026-12-06T14:15:44Z",
+          "localizedDescription": "Lgerkino v1.1.0 (Build 10) — GitHub Actions CI Run #10\n• fix(ios): Nutstore WebDAV root folder auto-resolve, reject half-typed LAN IPs, poster overflow layout, two-pass danmu bitmap + lane overlap fix",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.1.0-b10/Lgerkino-v1.1.0-b10.ipa",
+          "size": 18232755,
+          "sha256": "ca8303376a2eb938cc17e02368177b8b873ff563dd980c24cfa818af80df2af7",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.0",
           "buildVersion": "9",
           "date": "2026-12-06T13:30:00Z",
           "localizedDescription": "Lgerkino v1.1.0 (Build 9) — GitHub Actions CI Run #9\n• fix(ios): unwrap optional KSPlayer view & eliminate async IIFE closures for Swift 5.10",
