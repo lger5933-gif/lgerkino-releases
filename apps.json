@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "21",
+          "date": "2026-12-07T05:58:31Z",
+          "localizedDescription": "Lgerkino v1.7.0 (Build 21) — GitHub Actions CI Run #21\n• fix(ios): replace remaining selectedDetailTarget with navPath in BilibiliView",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.7.0-b21/Lgerkino-v1.7.0-b21.ipa",
+          "size": 39235462,
+          "sha256": "2b3cefc816b8e3371812f4c11e4d85b296a2acaf434ef62a237d3dbc04b27bab",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.2",
           "buildVersion": "19",
           "date": "2026-12-07T02:09:02Z",
