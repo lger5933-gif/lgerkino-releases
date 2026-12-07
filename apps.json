@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.6.1",
+          "buildVersion": "18",
+          "date": "2026-12-07T01:17:11Z",
+          "localizedDescription": "Lgerkino v1.6.1 (Build 18) — GitHub Actions CI Run #18\n• fix(ios): v1.6.1 cloud-drive & CatPawOpen play URL normalization, direct subscription/site switcher without search popup, and stale content cleanup",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.6.1-b18/Lgerkino-v1.6.1-b18.ipa",
+          "size": 39167328,
+          "sha256": "db88ce16438406a01c03a0435ce339f68ace78e695517cba4cb2aeaa7ed93973",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "17",
           "date": "2026-12-06T18:12:27Z",
