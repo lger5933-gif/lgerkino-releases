@@ -15,12 +15,22 @@
       "bundleIdentifier": "com.lgerkino.app",
       "developerName": "Lgerkino",
       "subtitle": "iPhone & iPad 纯原生聚合影院 · 直播 · 弹幕 · Bilibili",
-      "localizedDescription": "Lgerkino 2.0 是一款专为 iPhone 与 iPad（iOS 16+ / iOS 26 Liquid Glass）打造的纯原生聚合影院客户端：\n• 映匣级液态玻璃视觉重构：支持 iOS 26 原生 Liquid Glass 折射材质、通顶全出血封面动态取色画布、6 套精选主题色系（默认樱花玫瑰粉）与自定义 5 槽位底栏\n• 全新「现在观看」沉浸式首屏：跨源合并 VOD 点播、Bilibili 4K 与网盘观影进度的待播清单巨幕轮播，一键续播\n• 手机本地直跑猫源（.js.md5）：内置 NodeMobile（无 JIT Node.js 26 运行时），直接解析运行 CatPawOpen 全站点及自带「配置|中心 (/website)」网页\n• 全格式点播与双端同步：支持 TVBox 单仓/多仓/加密源、夸克等网盘直连、AngelLive 直播、120Hz 弹幕，以及局域网/Gist/WebDAV 双向同步",
+      "localizedDescription": "Lgerkino 2.1 是一款专为 iPhone 与 iPad（iOS 16+ / iOS 26 Liquid Glass）打造的纯原生聚合影院客户端：\n• 全新「发现」独立元数据中心：开箱直连豆瓣热门榜单与 Bangumi 每日番剧放送表（可选 TMDB / OMDb 解锁 8 站矢量评分徽章条），点击影视自动并发搜遍全站片源\n• 映匣级液态玻璃视觉重构：支持 iOS 26 原生 Liquid Glass 折射材质、通顶全出血封面动态取色画布、6 套精选主题色系（默认樱花玫瑰粉）与自定义 5 槽位底栏\n• 全新「现在观看」沉浸式首屏：跨源合并 VOD 点播、Bilibili 4K 与网盘观影进度的待播清单巨幕轮播，一键续播\n• 手机本地直跑猫源（.js.md5）：内置 NodeMobile（无 JIT Node.js 26 运行时），直接解析运行 CatPawOpen 全站点及自带「配置|中心 (/website)」网页\n• 全格式点播与双端同步：支持 TVBox 单仓/多仓/加密源、夸克等网盘直连、AngelLive 直播、120Hz 弹幕，以及局域网/Gist/WebDAV 双向同步",
       "iconURL": "https://fastly.jsdelivr.net/gh/lger5933-gif/lgerkino-releases@main/icon.png",
       "tintColor": "#FF4D88",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "29",
+          "date": "2026-12-08T09:06:12Z",
+          "localizedDescription": "Lgerkino v2.1.0 (Build 29) — GitHub Actions CI Run #29\n• fix(discover): mark pure DiscoverCatalogService static helpers nonisolated",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.1.0-b29/Lgerkino-v2.1.0-b29.ipa",
+          "size": 39905445,
+          "sha256": "9ac04b3d440cf89fb75d59ad6f9cd6de36d1c068ba3ab171579d4dcdd5b4a28c",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.0.0",
           "buildVersion": "26",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.1.0-b9/Lgerkino-v1.1.0-b9.ipa",
           "size": 18223322,
           "sha256": "6fc340dc7a8bdcca8ad73181b2840871e6aea0b3a5f2239723b21b22c9f0b98e",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "6",
-          "date": "2026-12-06T11:21:21Z",
-          "localizedDescription": "V1.0.0 正式自用版（Build 6）：\n• 全源并发流式聚合搜索（TVBox/CatVod + Angel Live + Bilibili）与超时熔断\n• iPhone 悬浮底栏 + iPad Split View 分屏与响应式多列布局\n• KSPlayer 硬解、120Hz 高刷弹幕、画中画（PiP）与 AirPlay / DLNA 投屏\n• 原生纯净 Bilibili 客户端（4K HDR DASH、扫码/Cookie 登录、Protobuf 弹幕）\n• 发热控制、高密弹幕限流与后台内存/磁盘自动回收",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.0.0-b6/Lgerkino-v1.0.0-b6.ipa",
-          "size": 17998921,
-          "sha256": "064b45e2d27cd34bde687e26b12b4bfe399d92683f67820d636747754ae5c49a",
           "minOSVersion": "16.0"
         }
       ],
