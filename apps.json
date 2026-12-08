@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "22",
+          "date": "2026-12-08T01:04:35Z",
+          "localizedDescription": "Lgerkino v1.8.0 (Build 22) — GitHub Actions CI Run #22\n• feat(ios): v1.8.0 Quark 6x parallel accelerator, Bilibili AVPlayer auto-route fix, overflow-proof HUD, zero-lag responsiveness & minimalist animations",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.8.0-b22/Lgerkino-v1.8.0-b22.ipa",
+          "size": 39307614,
+          "sha256": "9796a13e5445fe08471cfd83b0a351d2ec1afbcea1e3985b1698288ca8399b4f",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.7.0",
           "buildVersion": "21",
           "date": "2026-12-07T05:58:31Z",
