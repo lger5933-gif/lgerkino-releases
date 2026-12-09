@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.5.0",
+          "buildVersion": "39",
+          "date": "2026-12-09T05:51:01Z",
+          "localizedDescription": "Lgerkino v2.5.0 (Build 39) — GitHub Actions CI Run #39\n• fix(v2.5.0): make next-episode boundary check testable",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.0-b39/Lgerkino-v2.5.0-b39.ipa",
+          "size": 40519340,
+          "sha256": "d6241ebeda05bd75bf709d205d578afbc00e870b5c3be73b97f4ee3bf216da42",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.4.0",
           "buildVersion": "35",
           "date": "2026-12-09T04:29:13Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.2.0-b13/Lgerkino-v1.2.0-b13.ipa",
           "size": 18423441,
           "sha256": "57ecd9c6fe42272020e4ba3e7bd24d17326ceb90926168988fa90d5f4925dff4",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.1",
-          "buildVersion": "11",
-          "date": "2026-12-06T14:28:54Z",
-          "localizedDescription": "Lgerkino v1.1.1 (Build 11) — GitHub Actions CI Run #11\n• chore(ios): bump marketing version to 1.1.1 so SideStore detects the update",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.1.1-b11/Lgerkino-v1.1.1-b11.ipa",
-          "size": 18232725,
-          "sha256": "26ef7f34eef57768e049a2a9968fce5824ca68941c7b7bbf2d4a81fead7276ba",
           "minOSVersion": "16.0"
         }
       ],
