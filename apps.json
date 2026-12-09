@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "40",
+          "date": "2026-12-09T06:43:42Z",
+          "localizedDescription": "Lgerkino v2.5.1 (Build 40) — GitHub Actions CI Run #40\n• fix(v2.5.1): eliminate motion smear, fix back button & episode alignment",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.1-b40/Lgerkino-v2.5.1-b40.ipa",
+          "size": 40535646,
+          "sha256": "9973927a8610863b52550a1b64584102e7f56349d5b78db35e76cd5dd9f68814",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "39",
           "date": "2026-12-09T05:51:01Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.3.0-b14/Lgerkino-v1.3.0-b14.ipa",
           "size": 18692009,
           "sha256": "39d8905fce54702aaf7f2f04024021403090637128a5e46968fd37a6a9b3c379",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "13",
-          "date": "2026-12-06T15:54:29Z",
-          "localizedDescription": "Lgerkino v1.2.0 (Build 13) — GitHub Actions CI Run #13\n• fix(tests): expect 7 roadmap milestones for v1.2.0 standalone sources & sync",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.2.0-b13/Lgerkino-v1.2.0-b13.ipa",
-          "size": 18423441,
-          "sha256": "57ecd9c6fe42272020e4ba3e7bd24d17326ceb90926168988fa90d5f4925dff4",
           "minOSVersion": "16.0"
         }
       ],
