@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.6.0",
+          "buildVersion": "45",
+          "date": "2026-12-10T06:05:09Z",
+          "localizedDescription": "Lgerkino v2.6.0 (Build 45) — GitHub Actions CI Run #45\n• Merge pull request #1 from lger5933-gif/feat/ffmpeg-interpolation-2.6.0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.6.0-b45/Lgerkino-v2.6.0-b45.ipa",
+          "size": 40580800,
+          "sha256": "72255f18464ae99a43216fdc84d8673dfaf6322ce4b2673087a5176ddcf1da84",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.2",
           "buildVersion": "43",
           "date": "2026-12-10T03:53:32Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.6.1-b18/Lgerkino-v1.6.1-b18.ipa",
           "size": 39167328,
           "sha256": "db88ce16438406a01c03a0435ce339f68ace78e695517cba4cb2aeaa7ed93973",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.6.0",
-          "buildVersion": "17",
-          "date": "2026-12-06T18:12:27Z",
-          "localizedDescription": "Lgerkino v1.6.0 (Build 17) — GitHub Actions CI Run #17\n• feat(ios): v1.6.0 zero-hop direct CatPawOpen engine, iOS sandbox cwd/NODE_PATH EPERM fix, V8 compile cache, native health probe & msearch",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.6.0-b17/Lgerkino-v1.6.0-b17.ipa",
-          "size": 39142492,
-          "sha256": "2b1f36569542f26c25a403e82b333e267b5ec00f3291810ac2d815d4f0cb50f4",
           "minOSVersion": "16.0"
         }
       ],
