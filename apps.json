@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.6.1",
+          "buildVersion": "49",
+          "date": "2026-12-10T07:20:56Z",
+          "localizedDescription": "Lgerkino v2.6.1 (Build 49) — GitHub Actions CI Run #49\n• Merge pull request #3 from lger5933-gif/feat/ui-polish-2.6.1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.6.1-b49/Lgerkino-v2.6.1-b49.ipa",
+          "size": 40573538,
+          "sha256": "dcaef5e8df8f85179858aceff2ada864e1856aeeac125178e76d7d4ea134f818",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.6.0",
           "buildVersion": "47",
           "date": "2026-12-10T06:44:37Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.7.0-b21/Lgerkino-v1.7.0-b21.ipa",
           "size": 39235462,
           "sha256": "2b3cefc816b8e3371812f4c11e4d85b296a2acaf434ef62a237d3dbc04b27bab",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.6.2",
-          "buildVersion": "19",
-          "date": "2026-12-07T02:09:02Z",
-          "localizedDescription": "Lgerkino v1.6.2 (Build 19) — GitHub Actions CI Run #19\n• fix(ios): v1.6.2 Quark original-quality direct playback, pro rate-aware variable-speed sync & ProMotion pacing",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.6.2-b19/Lgerkino-v1.6.2-b19.ipa",
-          "size": 39183263,
-          "sha256": "3b7499ac62cecb35acbc684f1e07fa5b55da23e9c820d0b22f8b779831d6d7c0",
           "minOSVersion": "16.0"
         }
       ],
