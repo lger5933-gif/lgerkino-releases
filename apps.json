@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.5.2",
+          "buildVersion": "42",
+          "date": "2026-12-10T03:03:57Z",
+          "localizedDescription": "Lgerkino v2.5.2 (Build 42) — 修复 SideStore 更新识别\n• 强制刷新 60fps 补帧、缓冲策略与网盘加速器测试版",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.2-b42/Lgerkino-v2.5.2-b42.ipa",
+          "size": 40541750,
+          "sha256": "1ff1722ad26f58f6277229a3f9f254ece446465927ad63eab041dc0878fbf971",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.1",
           "buildVersion": "41",
           "date": "2026-12-10T02:50:42Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.5.0-b16/Lgerkino-v1.5.0-b16.ipa",
           "size": 39125877,
           "sha256": "2d39d1f41f96f3044e6b830ac16c3d7dea9c74e3e05345e5c2bf4f66c9a7ff12",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.4.0",
-          "buildVersion": "15",
-          "date": "2026-12-06T17:14:27Z",
-          "localizedDescription": "Lgerkino v1.4.0 (Build 15) — GitHub Actions CI Run #15\n• feat(ios): v1.4.0 Yingxia-style top Config Center, in-app WebView cloud drive login & built-in LAN web config page",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.4.0-b15/Lgerkino-v1.4.0-b15.ipa",
-          "size": 18820192,
-          "sha256": "a87ffffd8a1cef7a35a6bd07767749f886504e3c7d6c2caddef28dc0c4aac823",
           "minOSVersion": "16.0"
         }
       ],
