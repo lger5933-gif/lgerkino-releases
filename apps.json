@@ -23,6 +23,16 @@
       "versions": [
         {
           "version": "2.7.0",
+          "buildVersion": "55",
+          "date": "2026-12-11T07:03:05Z",
+          "localizedDescription": "Lgerkino v2.7.0 (Build 55) — GitHub Actions CI Run #55\n• round15-17: live login / huya v2 / hero stage / theme contrast / scrub freeze fix / async VT",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.0-b55/Lgerkino-v2.7.0-b55.ipa",
+          "size": 40730345,
+          "sha256": "120d0955f821fc57683e31f1fc49a2df89c12efcdf42510665b42b22df48f60e",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.7.0",
           "buildVersion": "54",
           "date": "2026-12-11T05:28:19Z",
           "localizedDescription": "Lgerkino v2.7.0 (Build 54) — GitHub Actions CI Run #54\n• Merge pull request #5 from lger5933-gif/feat/2.7.0-daylight-glass",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.0.0-b26/Lgerkino-v2.0.0-b26.ipa",
           "size": 39511365,
           "sha256": "25001fa0afd746c1db1b9c4b2354cf3f56be14745dcc91757a375374e326c1f3",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.9.0",
-          "buildVersion": "23",
-          "date": "2026-12-08T01:39:50Z",
-          "localizedDescription": "Lgerkino v1.9.0 (Build 23) — GitHub Actions CI Run #23\n• feat(v1.9.0): zero-wait Quark streaming accelerator, 120Hz anti-jank rendering, and OLED cinema UI redesign",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.9.0-b23/Lgerkino-v1.9.0-b23.ipa",
-          "size": 39350094,
-          "sha256": "6aece2d9d971ebcc68eb5c7c271ac0caecead2d8c4d39a0d342710f94b766384",
           "minOSVersion": "16.0"
         }
       ],
