@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.0",
+          "buildVersion": "54",
+          "date": "2026-12-11T05:28:19Z",
+          "localizedDescription": "Lgerkino v2.7.0 (Build 54) — GitHub Actions CI Run #54\n• Merge pull request #5 from lger5933-gif/feat/2.7.0-daylight-glass",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.0-b54/Lgerkino-v2.7.0-b54.ipa",
+          "size": 40684790,
+          "sha256": "64a9f11a1f343cb0c6627a4a5959660c326f334839512490b72c1abe7f226bed",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.6.2",
           "buildVersion": "51",
           "date": "2026-12-10T08:22:38Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.9.0-b23/Lgerkino-v1.9.0-b23.ipa",
           "size": 39350094,
           "sha256": "6aece2d9d971ebcc68eb5c7c271ac0caecead2d8c4d39a0d342710f94b766384",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.8.0",
-          "buildVersion": "22",
-          "date": "2026-12-08T01:04:35Z",
-          "localizedDescription": "Lgerkino v1.8.0 (Build 22) — GitHub Actions CI Run #22\n• feat(ios): v1.8.0 Quark 6x parallel accelerator, Bilibili AVPlayer auto-route fix, overflow-proof HUD, zero-lag responsiveness & minimalist animations",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v1.8.0-b22/Lgerkino-v1.8.0-b22.ipa",
-          "size": 39307614,
-          "sha256": "9796a13e5445fe08471cfd83b0a351d2ec1afbcea1e3985b1698288ca8399b4f",
           "minOSVersion": "16.0"
         }
       ],
