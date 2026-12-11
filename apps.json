@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.56",
+          "buildVersion": "56",
+          "date": "2026-12-11T07:29:03Z",
+          "localizedDescription": "Lgerkino v2.7.56 (Build 56) — GitHub Actions CI Run #56\n• ci: unique marketing version per build so SideStore detects updates",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.56-b56/Lgerkino-v2.7.56-b56.ipa",
+          "size": 40730472,
+          "sha256": "162918dc28a70cc2065de56a137e48a31952cbcacdd77adb78d012d9feb720df",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.0",
           "buildVersion": "55",
           "date": "2026-12-11T07:03:05Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.1.0-b29/Lgerkino-v2.1.0-b29.ipa",
           "size": 39905445,
           "sha256": "9ac04b3d440cf89fb75d59ad6f9cd6de36d1c068ba3ab171579d4dcdd5b4a28c",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.0",
-          "buildVersion": "26",
-          "date": "2026-12-08T08:19:03Z",
-          "localizedDescription": "Lgerkino v2.0.0 (Build 26) — GitHub Actions CI Run #26\n• fix(watch-now): align BiliVideoCard and LiveFavoriteItem property names",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.0.0-b26/Lgerkino-v2.0.0-b26.ipa",
-          "size": 39511365,
-          "sha256": "25001fa0afd746c1db1b9c4b2354cf3f56be14745dcc91757a375374e326c1f3",
           "minOSVersion": "16.0"
         }
       ],
