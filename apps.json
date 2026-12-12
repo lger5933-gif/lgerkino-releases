@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.58",
+          "buildVersion": "58",
+          "date": "2026-12-12T05:22:40Z",
+          "localizedDescription": "Lgerkino v2.7.58 (Build 58) — GitHub Actions CI Run #58\n• feat: show danmu match error in PlayerHUDView",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.58-b58/Lgerkino-v2.7.58-b58.ipa",
+          "size": 41005548,
+          "sha256": "807e1d08dc51ce3e1f2896096e181f2c1cd281216077fc87a1a092cf6b40385b",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.57",
           "buildVersion": "57",
           "date": "2026-12-12T04:41:57Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.4.0-b35/Lgerkino-v2.4.0-b35.ipa",
           "size": 40351903,
           "sha256": "da5cbf37634a2d10a8f9eb77a45f1802fcb40e5c81c59e111a379cdbe4ab226a",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.3.0",
-          "buildVersion": "33",
-          "date": "2026-12-08T10:19:29Z",
-          "localizedDescription": "Lgerkino v2.3.0 (Build 33) — GitHub Actions CI Run #33\n• fix(subtitles): trim whitespace before splitting VTT/SRT end timestamp",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.3.0-b33/Lgerkino-v2.3.0-b33.ipa",
-          "size": 40237245,
-          "sha256": "4a15fe17e1ad262c221562446fd04a9c3696ea328b036083d54126f0e735e6e3",
           "minOSVersion": "16.0"
         }
       ],
