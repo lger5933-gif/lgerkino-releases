@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.60",
+          "buildVersion": "60",
+          "date": "2026-12-12T11:42:49Z",
+          "localizedDescription": "Lgerkino v2.7.60 (Build 60) — GitHub Actions CI Run #60\n• fix: replace URLSessionWebSocketTask in LiveDanmuService",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.60-b60/Lgerkino-v2.7.60-b60.ipa",
+          "size": 41014383,
+          "sha256": "a3e7f60d73e6d70a35e6c3c112f5b2cdffcbd2c19878fd735cb6eec5468d9632",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.59",
           "buildVersion": "59",
           "date": "2026-12-12T11:17:42Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.1-b40/Lgerkino-v2.5.1-b40.ipa",
           "size": 40535646,
           "sha256": "9973927a8610863b52550a1b64584102e7f56349d5b78db35e76cd5dd9f68814",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.5.0",
-          "buildVersion": "39",
-          "date": "2026-12-09T05:51:01Z",
-          "localizedDescription": "Lgerkino v2.5.0 (Build 39) — GitHub Actions CI Run #39\n• fix(v2.5.0): make next-episode boundary check testable",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.0-b39/Lgerkino-v2.5.0-b39.ipa",
-          "size": 40519340,
-          "sha256": "d6241ebeda05bd75bf709d205d578afbc00e870b5c3be73b97f4ee3bf216da42",
           "minOSVersion": "16.0"
         }
       ],
