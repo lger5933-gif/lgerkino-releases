@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.57",
+          "buildVersion": "57",
+          "date": "2026-12-12T04:41:57Z",
+          "localizedDescription": "Lgerkino v2.7.57 (Build 57) — GitHub Actions CI Run #57\n• feat: integrate danmu auth, subtitle search/translation, and speech subtitles",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.57-b57/Lgerkino-v2.7.57-b57.ipa",
+          "size": 41003436,
+          "sha256": "6ff8e371bef7a962b66ad8510a70691a11837158a79b7f31f6698a9b4fc8aceb",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.56",
           "buildVersion": "56",
           "date": "2026-12-11T07:29:03Z",
@@ -160,23 +170,14 @@
           "size": 40237245,
           "sha256": "4a15fe17e1ad262c221562446fd04a9c3696ea328b036083d54126f0e735e6e3",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.0",
-          "buildVersion": "29",
-          "date": "2026-12-08T09:06:12Z",
-          "localizedDescription": "Lgerkino v2.1.0 (Build 29) — GitHub Actions CI Run #29\n• fix(discover): mark pure DiscoverCatalogService static helpers nonisolated",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.1.0-b29/Lgerkino-v2.1.0-b29.ipa",
-          "size": 39905445,
-          "sha256": "9ac04b3d440cf89fb75d59ad6f9cd6de36d1c068ba3ab171579d4dcdd5b4a28c",
-          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Lgerkino 需要访问局域网以支持 iPhone 与 iPad 局域网免账号直连同步，以及发现 DLNA 投屏设备。",
-          "NSPhotoLibraryAddUsageDescription": "Lgerkino 需要将 Bilibili 登录二维码保存到相册，便于单机 iPhone 在哔哩哔哩 App 中扫码登录。"
+          "NSPhotoLibraryAddUsageDescription": "Lgerkino 需要将 Bilibili 登录二维码保存到相册，便于单机 iPhone 在哔哩哔哩 App 中扫码登录。",
+          "NSSpeechRecognitionUsageDescription": "Lgerkino 需要使用语音识别，为没有字幕的视频自动生成字幕（只识别正在播放的视频声音，不会使用麦克风）。"
         }
       }
     }
