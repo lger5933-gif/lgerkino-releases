@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.59",
+          "buildVersion": "59",
+          "date": "2026-12-12T11:17:42Z",
+          "localizedDescription": "Lgerkino v2.7.59 (Build 59) — GitHub Actions CI Run #59\n• fix: auto-reconnect live danmu and show disconnect reason",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.59-b59/Lgerkino-v2.7.59-b59.ipa",
+          "size": 41005706,
+          "sha256": "5c1d71e60dd7abde77dfd7a1c083194a24b8d088b3df131c347fc7845addd59a",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.58",
           "buildVersion": "58",
           "date": "2026-12-12T05:22:40Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.0-b39/Lgerkino-v2.5.0-b39.ipa",
           "size": 40519340,
           "sha256": "d6241ebeda05bd75bf709d205d578afbc00e870b5c3be73b97f4ee3bf216da42",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.4.0",
-          "buildVersion": "35",
-          "date": "2026-12-09T04:29:13Z",
-          "localizedDescription": "Lgerkino v2.4.0 (Build 35) — GitHub Actions CI Run #35\n• fix(player): remove accidental setStatusHandler from device-only VTMLStage",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.4.0-b35/Lgerkino-v2.4.0-b35.ipa",
-          "size": 40351903,
-          "sha256": "da5cbf37634a2d10a8f9eb77a45f1802fcb40e5c81c59e111a379cdbe4ab226a",
           "minOSVersion": "16.0"
         }
       ],
