@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.61",
+          "buildVersion": "61",
+          "date": "2026-12-14T03:03:40Z",
+          "localizedDescription": "Lgerkino v2.7.61 (Build 61) — GitHub Actions CI Run #61\n• fix: observe DiscoverCatalogService, unblock detail auto-match, harden AI speech subtitles",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.61-b61/Lgerkino-v2.7.61-b61.ipa",
+          "size": 41020585,
+          "sha256": "1804deaa48af54b3ef95b85f346b0e06884f3d411bbf9a5294d2c96ba4e636cd",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.60",
           "buildVersion": "60",
           "date": "2026-12-12T11:42:49Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.1-b41/Lgerkino-v2.5.1-b41.ipa",
           "size": 40541750,
           "sha256": "efd1b5a368d5ebcbc35bdd24248013776770b948fa9e08035e0625bfe6c35bea",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.5.1",
-          "buildVersion": "40",
-          "date": "2026-12-09T06:43:42Z",
-          "localizedDescription": "Lgerkino v2.5.1 (Build 40) — GitHub Actions CI Run #40\n• fix(v2.5.1): eliminate motion smear, fix back button & episode alignment",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.1-b40/Lgerkino-v2.5.1-b40.ipa",
-          "size": 40535646,
-          "sha256": "9973927a8610863b52550a1b64584102e7f56349d5b78db35e76cd5dd9f68814",
           "minOSVersion": "16.0"
         }
       ],
