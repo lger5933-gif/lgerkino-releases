@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.62",
+          "buildVersion": "62",
+          "date": "2026-12-14T07:17:53Z",
+          "localizedDescription": "Lgerkino v2.7.62 (Build 62) — GitHub Actions CI Run #62\n• perf(ios): smart LTPO power, smooth scroll, true 60fps 4K pan-safe VT, seamless 2x swipe-lock, new AppIcon",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.62-b62/Lgerkino-v2.7.62-b62.ipa",
+          "size": 37735387,
+          "sha256": "37110ee2ce83147d7f2505bec7f2be8ca9f63b8f3f8128f05854f6112f2155cf",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.61",
           "buildVersion": "61",
           "date": "2026-12-14T03:03:40Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.2-b42/Lgerkino-v2.5.2-b42.ipa",
           "size": 40541750,
           "sha256": "1ff1722ad26f58f6277229a3f9f254ece446465927ad63eab041dc0878fbf971",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.5.1",
-          "buildVersion": "41",
-          "date": "2026-12-10T02:50:42Z",
-          "localizedDescription": "Lgerkino v2.5.1 (Build 41) — GitHub Actions CI Run #41\n• fix(player): stabilize 60fps interpolation and streaming buffers",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.1-b41/Lgerkino-v2.5.1-b41.ipa",
-          "size": 40541750,
-          "sha256": "efd1b5a368d5ebcbc35bdd24248013776770b948fa9e08035e0625bfe6c35bea",
           "minOSVersion": "16.0"
         }
       ],
