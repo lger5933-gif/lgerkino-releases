@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.63",
+          "buildVersion": "63",
+          "date": "2026-12-15T01:55:09Z",
+          "localizedDescription": "Lgerkino v2.7.63 (Build 63) — GitHub Actions CI Run #63\n• feat(ios): iCloud sync + Apple login, cold-launch scroll fixes, minimalist white UI & Bilibili search",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.63-b63/Lgerkino-v2.7.63-b63.ipa",
+          "size": 37703562,
+          "sha256": "d19825fe876213aeb9cfbaad50deaf5639db9bca2d50dbcf30eda1a40565bb49",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.62",
           "buildVersion": "62",
           "date": "2026-12-14T07:17:53Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.2-b43/Lgerkino-v2.5.2-b43.ipa",
           "size": 40561102,
           "sha256": "e89ec5c48f784f88701c7c02b2a9d8f68095c91049e67f9741c8f5a0eca5fb95",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.5.2",
-          "buildVersion": "42",
-          "date": "2026-12-10T03:03:57Z",
-          "localizedDescription": "Lgerkino v2.5.2 (Build 42) — 修复 SideStore 更新识别\n• 强制刷新 60fps 补帧、缓冲策略与网盘加速器测试版",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.5.2-b42/Lgerkino-v2.5.2-b42.ipa",
-          "size": 40541750,
-          "sha256": "1ff1722ad26f58f6277229a3f9f254ece446465927ad63eab041dc0878fbf971",
           "minOSVersion": "16.0"
         }
       ],
