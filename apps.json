@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.71",
+          "buildVersion": "71",
+          "date": "2026-12-17T07:03:16Z",
+          "localizedDescription": "Lgerkino v2.7.71 (Build 71) — GitHub Actions CI Run #71\n• perf(music): faster Jay Chou/cross-source playback, full QQ direct lyrics with smooth scrolling & unified local red-heart playlist",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.71-b71/Lgerkino-v2.7.71-b71.ipa",
+          "size": 38458481,
+          "sha256": "c472bb2b23f6b7311f9e722e62f41e98f97b30575280911f8834cdbe3863570a",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.70",
           "buildVersion": "70",
           "date": "2026-12-17T06:31:53Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.56-b56/Lgerkino-v2.7.56-b56.ipa",
           "size": 40730472,
           "sha256": "162918dc28a70cc2065de56a137e48a31952cbcacdd77adb78d012d9feb720df",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.0",
-          "buildVersion": "55",
-          "date": "2026-12-11T07:03:05Z",
-          "localizedDescription": "Lgerkino v2.7.0 (Build 55) — GitHub Actions CI Run #55\n• round15-17: live login / huya v2 / hero stage / theme contrast / scrub freeze fix / async VT",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.0-b55/Lgerkino-v2.7.0-b55.ipa",
-          "size": 40730345,
-          "sha256": "120d0955f821fc57683e31f1fc49a2df89c12efcdf42510665b42b22df48f60e",
           "minOSVersion": "16.0"
         }
       ],
