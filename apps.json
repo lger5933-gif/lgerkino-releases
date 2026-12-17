@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.66",
+          "buildVersion": "66",
+          "date": "2026-12-17T03:28:15Z",
+          "localizedDescription": "Lgerkino v2.7.66 (Build 66) — GitHub Actions CI Run #66\n• fix(ios): Discover perf/images/layout, Search & player swipe-back, speed HUD & expanded TMDB/Douban shelves",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.66-b66/Lgerkino-v2.7.66-b66.ipa",
+          "size": 37790729,
+          "sha256": "a4bae651edc6da809d1f4dfda046e60c3f77834ea0dc4954b0f23ca3af61f737",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.65",
           "buildVersion": "65",
           "date": "2026-12-17T02:44:12Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.6.1-b49/Lgerkino-v2.6.1-b49.ipa",
           "size": 40573538,
           "sha256": "dcaef5e8df8f85179858aceff2ada864e1856aeeac125178e76d7d4ea134f818",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.6.0",
-          "buildVersion": "47",
-          "date": "2026-12-10T06:44:37Z",
-          "localizedDescription": "Lgerkino v2.6.0 (Build 47) — GitHub Actions CI Run #47\n• Merge pull request #2 from lger5933-gif/feat/ffmpeg-interpolation-2.6.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.6.0-b47/Lgerkino-v2.6.0-b47.ipa",
-          "size": 40583401,
-          "sha256": "4de38c08bea17ac85989fb5e1d254743885ce52c5cc3ca8216469b864ba8523a",
           "minOSVersion": "16.0"
         }
       ],
