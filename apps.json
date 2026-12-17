@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.68",
+          "buildVersion": "68",
+          "date": "2026-12-17T04:53:09Z",
+          "localizedDescription": "Lgerkino v2.7.68 (Build 68) — GitHub Actions CI Run #68\n• fix(ios): mark pure static music helpers nonisolated for Swift concurrency",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.68-b68/Lgerkino-v2.7.68-b68.ipa",
+          "size": 38319030,
+          "sha256": "48038a2cbf0e492978469ca44cf0f80ece792ff04e8ee20ed56026d2eec49699",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.66",
           "buildVersion": "66",
           "date": "2026-12-17T03:28:15Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.6.2-b51/Lgerkino-v2.6.2-b51.ipa",
           "size": 40573565,
           "sha256": "35dd5a2c2de1ebda0ce3c48e694f0f00863b9d44428d78b6efd32997b97f4d10",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.6.1",
-          "buildVersion": "49",
-          "date": "2026-12-10T07:20:56Z",
-          "localizedDescription": "Lgerkino v2.6.1 (Build 49) — GitHub Actions CI Run #49\n• Merge pull request #3 from lger5933-gif/feat/ui-polish-2.6.1",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.6.1-b49/Lgerkino-v2.6.1-b49.ipa",
-          "size": 40573538,
-          "sha256": "dcaef5e8df8f85179858aceff2ada864e1856aeeac125178e76d7d4ea134f818",
           "minOSVersion": "16.0"
         }
       ],
