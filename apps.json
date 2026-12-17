@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.70",
+          "buildVersion": "70",
+          "date": "2026-12-17T06:31:53Z",
+          "localizedDescription": "Lgerkino v2.7.70 (Build 70) — GitHub Actions CI Run #70\n• feat(music): built-in playable free sources (JOOX/NE/Bili), anti-cover matcher, fix JS runtime & plugin manager UI",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.70-b70/Lgerkino-v2.7.70-b70.ipa",
+          "size": 38438716,
+          "sha256": "ec55fd00e4d622febd86537d09db35beed2b0a44d74a4b0bcc3b72052bffd04f",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.69",
           "buildVersion": "69",
           "date": "2026-12-17T05:47:37Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.0-b55/Lgerkino-v2.7.0-b55.ipa",
           "size": 40730345,
           "sha256": "120d0955f821fc57683e31f1fc49a2df89c12efcdf42510665b42b22df48f60e",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.0",
-          "buildVersion": "54",
-          "date": "2026-12-11T05:28:19Z",
-          "localizedDescription": "Lgerkino v2.7.0 (Build 54) — GitHub Actions CI Run #54\n• Merge pull request #5 from lger5933-gif/feat/2.7.0-daylight-glass",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.0-b54/Lgerkino-v2.7.0-b54.ipa",
-          "size": 40684790,
-          "sha256": "64a9f11a1f343cb0c6627a4a5959660c326f334839512490b72c1abe7f226bed",
           "minOSVersion": "16.0"
         }
       ],
