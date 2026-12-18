@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.74",
+          "buildVersion": "74",
+          "date": "2026-12-18T04:11:58Z",
+          "localizedDescription": "Lgerkino v2.7.74 (Build 74) — GitHub Actions CI Run #74\n• merge: swarm-video-enhance-ffeab980",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.74-b74/Lgerkino-v2.7.74-b74.ipa",
+          "size": 38663017,
+          "sha256": "431d4778c3c8bdc7991a288a8ebd0cb72fb731a90f9024e34b889f944a7e48a7",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.73",
           "buildVersion": "73",
           "date": "2026-12-18T01:57:31Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.59-b59/Lgerkino-v2.7.59-b59.ipa",
           "size": 41005706,
           "sha256": "5c1d71e60dd7abde77dfd7a1c083194a24b8d088b3df131c347fc7845addd59a",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.58",
-          "buildVersion": "58",
-          "date": "2026-12-12T05:22:40Z",
-          "localizedDescription": "Lgerkino v2.7.58 (Build 58) — GitHub Actions CI Run #58\n• feat: show danmu match error in PlayerHUDView",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.58-b58/Lgerkino-v2.7.58-b58.ipa",
-          "size": 41005548,
-          "sha256": "807e1d08dc51ce3e1f2896096e181f2c1cd281216077fc87a1a092cf6b40385b",
           "minOSVersion": "16.0"
         }
       ],
