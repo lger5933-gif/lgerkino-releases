@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.73",
+          "buildVersion": "73",
+          "date": "2026-12-18T01:57:31Z",
+          "localizedDescription": "Lgerkino v2.7.73 (Build 73) — GitHub Actions CI Run #73\n• feat(music): rock-solid built-in sources, expanded serif lyrics, divider-free player & iPad layouts",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.73-b73/Lgerkino-v2.7.73-b73.ipa",
+          "size": 38592117,
+          "sha256": "8aca4745c6161c18109c0e76a68ecc7593b91ec5a0cc09e9861e594799df9430",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.72",
           "buildVersion": "72",
           "date": "2026-12-18T01:02:18Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.58-b58/Lgerkino-v2.7.58-b58.ipa",
           "size": 41005548,
           "sha256": "807e1d08dc51ce3e1f2896096e181f2c1cd281216077fc87a1a092cf6b40385b",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.57",
-          "buildVersion": "57",
-          "date": "2026-12-12T04:41:57Z",
-          "localizedDescription": "Lgerkino v2.7.57 (Build 57) — GitHub Actions CI Run #57\n• feat: integrate danmu auth, subtitle search/translation, and speech subtitles",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.57-b57/Lgerkino-v2.7.57-b57.ipa",
-          "size": 41003436,
-          "sha256": "6ff8e371bef7a962b66ad8510a70691a11837158a79b7f31f6698a9b4fc8aceb",
           "minOSVersion": "16.0"
         }
       ],
