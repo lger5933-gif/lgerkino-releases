@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.82",
+          "buildVersion": "82",
+          "date": "2026-12-22T05:29:02Z",
+          "localizedDescription": "Lgerkino v2.7.82 (Build 82) — GitHub Actions CI Run #82\n• test(music): update Lock Screen animated artwork preview dimensions to 640x640 / 600x800",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.82-b82/Lgerkino-v2.7.82-b82.ipa",
+          "size": 39161140,
+          "sha256": "0a61150fcb25a355952d00ba96cece2d09fb284ed0851254b64849292346d1c7",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.78",
           "buildVersion": "78",
           "date": "2026-12-22T04:19:37Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.63-b63/Lgerkino-v2.7.63-b63.ipa",
           "size": 37703562,
           "sha256": "d19825fe876213aeb9cfbaad50deaf5639db9bca2d50dbcf30eda1a40565bb49",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.62",
-          "buildVersion": "62",
-          "date": "2026-12-14T07:17:53Z",
-          "localizedDescription": "Lgerkino v2.7.62 (Build 62) — GitHub Actions CI Run #62\n• perf(ios): smart LTPO power, smooth scroll, true 60fps 4K pan-safe VT, seamless 2x swipe-lock, new AppIcon",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.62-b62/Lgerkino-v2.7.62-b62.ipa",
-          "size": 37735387,
-          "sha256": "37110ee2ce83147d7f2505bec7f2be8ca9f63b8f3f8128f05854f6112f2155cf",
           "minOSVersion": "16.0"
         }
       ],
