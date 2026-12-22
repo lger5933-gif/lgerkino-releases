@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.84",
+          "buildVersion": "84",
+          "date": "2026-12-22T07:15:05Z",
+          "localizedDescription": "Lgerkino v2.7.84 (Build 84) — GitHub Actions CI Run #84\n• fix(music): use ARC-bridged MTAudioProcessingTap out parameter in MusicRhythmEngine",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.84-b84/Lgerkino-v2.7.84-b84.ipa",
+          "size": 39172112,
+          "sha256": "982aee8d1687e40442b050c124bb1415f00fcb356895dc1249df4ae0cd41bdd2",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.82",
           "buildVersion": "82",
           "date": "2026-12-22T05:29:02Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.64-b64/Lgerkino-v2.7.64-b64.ipa",
           "size": 37716011,
           "sha256": "70866088905343018139aaeca6b510416ce4e838af22496fffee7424d20f4ffc",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.63",
-          "buildVersion": "63",
-          "date": "2026-12-15T01:55:09Z",
-          "localizedDescription": "Lgerkino v2.7.63 (Build 63) — GitHub Actions CI Run #63\n• feat(ios): iCloud sync + Apple login, cold-launch scroll fixes, minimalist white UI & Bilibili search",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.63-b63/Lgerkino-v2.7.63-b63.ipa",
-          "size": 37703562,
-          "sha256": "d19825fe876213aeb9cfbaad50deaf5639db9bca2d50dbcf30eda1a40565bb49",
           "minOSVersion": "16.0"
         }
       ],
