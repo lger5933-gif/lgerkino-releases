@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.86",
+          "buildVersion": "86",
+          "date": "2026-12-23T04:07:37Z",
+          "localizedDescription": "Lgerkino v2.7.86 (Build 86) — GitHub Actions CI Run #86",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.86-b86/Lgerkino-v2.7.86-b86.ipa",
+          "size": 39175401,
+          "sha256": "5c3ecfd3e2e9863a67d1ca3d1ebb5e69c3c03b74abed08ebad48bc66ebab32a2",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.84",
           "buildVersion": "84",
           "date": "2026-12-22T07:15:05Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.65-b65/Lgerkino-v2.7.65-b65.ipa",
           "size": 37745059,
           "sha256": "6efd73a49b4ac26169236a9bbb1421be42a1986e22e259c9fae9e72f1507b986",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.64",
-          "buildVersion": "64",
-          "date": "2026-12-16T05:27:06Z",
-          "localizedDescription": "Lgerkino v2.7.64 (Build 64) — GitHub Actions CI Run #64\n• feat(ios): warm-paper UI redesign, Watch Now & Discover overhaul, fix 2x speed HDR dim & 60fps stutter",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.64-b64/Lgerkino-v2.7.64-b64.ipa",
-          "size": 37716011,
-          "sha256": "70866088905343018139aaeca6b510416ce4e838af22496fffee7424d20f4ffc",
           "minOSVersion": "16.0"
         }
       ],
