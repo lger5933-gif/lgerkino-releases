@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.90",
+          "buildVersion": "90",
+          "date": "2026-12-23T06:48:33Z",
+          "localizedDescription": "Lgerkino v2.7.90 (Build 90) — GitHub Actions CI Run #90",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.90-b90/Lgerkino-v2.7.90-b90.ipa",
+          "size": 39255968,
+          "sha256": "7563fd848c94ec9898a11fa35e7a7ba80a52df3b7d9380fd93bd277f2f148dde",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.86",
           "buildVersion": "86",
           "date": "2026-12-23T04:08:41Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.66-b66/Lgerkino-v2.7.66-b66.ipa",
           "size": 37790729,
           "sha256": "a4bae651edc6da809d1f4dfda046e60c3f77834ea0dc4954b0f23ca3af61f737",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.65",
-          "buildVersion": "65",
-          "date": "2026-12-17T02:44:12Z",
-          "localizedDescription": "Lgerkino v2.7.65 (Build 65) — GitHub Actions CI Run #65\n• feat(ios): fix custom search sources, align Bilibili bangumi grid, full-bleed poster hero UI",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.65-b65/Lgerkino-v2.7.65-b65.ipa",
-          "size": 37745059,
-          "sha256": "6efd73a49b4ac26169236a9bbb1421be42a1986e22e259c9fae9e72f1507b986",
           "minOSVersion": "16.0"
         }
       ],
