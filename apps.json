@@ -25,7 +25,7 @@
           "version": "2.7.93",
           "buildVersion": "93",
           "date": "2026-12-25T07:18:57Z",
-          "localizedDescription": "Lgerkino v2.7.93 (Build 93) — GitHub Actions CI Run #93\n• fix(discover,player): use Int votes default and BiliPlayableBundle audioStreams/isDASH fields",
+          "localizedDescription": "Lgerkino v2.7.93 (Build 93) — 缓冲根治 · 音乐动效修复 · 发现页生态升级\n\n• 音乐内核与动态封面彻底修复：\n  - 根治连续切歌卡死（流式探针取消 45MB FLAC 空读、彻底释放旧 AVPlayerItem/AudioMix、延迟非关键封面抓取）\n  - 修复 iOS 26 锁屏/预览动态封面上下 180° 颠倒，升级 v4 缓存并异步非阻塞编码\n  - 流体背景改用 CoreImage 预模糊缓存、自适应帧率/热节流与 3 档动态幅度开关（轻柔/标准/强烈），加入光学倒影与跨模式悬浮黑胶胶囊\n\n• 全站视频/网盘/B 站/HLS 缓冲管线根治：\n  - 解耦 AVPlayer 预读目标与缓冲恢复阈值、优化首帧与 Seek 响应，补全 FFmpeg 缓冲恢复水位与锁安全\n  - 网盘加速器补充百度网盘支持并修复拖动卡顿与并发上限；B 站接入官方 upos CDN 优选与流控连接池\n  - HLS 净网代理完整重写 KEY/MAP/多轨 URI、支持递归变体代理、HEAD 请求与自动恢复\n\n• 发现页 6 频道内容生态与 iPad 宽屏重构：\n  - 新增 6 大频道、9 大流媒体厂牌入口、6 套编辑精选与多维片库筛选矩阵\n  - 全量 Top 250 / 榜单无限分页、未裁切 2:3 今日新番卡、真正 7 日新番/剧集双轨追剧日历\n  - 详情页支持想看收藏（含微动效）、预告片、相似推荐、演职员作品集与 iPad 21:9 宽屏双栏排版\n\n• 全站双境视觉、并发架构与交互精修：\n  - 修复暖纸主题对比度、补全影视/B 站/直播骨架屏与并发状态刷新、搜索百科首卡与本地存储全异步落盘",
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.93-b93/Lgerkino-v2.7.93-b93.ipa",
           "size": 39714405,
           "sha256": "b05dde84a7cc479853326d2d745edc243d5ac333a3f9e6071150efa38d0eb2ab",
