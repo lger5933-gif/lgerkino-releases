@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.97",
+          "buildVersion": "97",
+          "date": "2026-12-25T12:00:49Z",
+          "localizedDescription": "Lgerkino v2.7.97 (Build 97) — GitHub Actions CI Run #97\n• fix(music,cinema): prevent background GPU/VideoToolbox termination and bottom dock disappearance after video exit",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.97-b97/Lgerkino-v2.7.97-b97.ipa",
+          "size": 39774908,
+          "sha256": "94964aab515fb5a5d209e8da031c5c351090198e05d8ad190a7a2514ff645660",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.96",
           "buildVersion": "96",
           "date": "2026-12-25T10:07:53Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.70-b70/Lgerkino-v2.7.70-b70.ipa",
           "size": 38438716,
           "sha256": "ec55fd00e4d622febd86537d09db35beed2b0a44d74a4b0bcc3b72052bffd04f",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.69",
-          "buildVersion": "69",
-          "date": "2026-12-17T05:47:37Z",
-          "localizedDescription": "Lgerkino v2.7.69 (Build 69) — GitHub Actions CI Run #69\n• feat(ios): Paper Listening Room music player redesign, 120Hz vinyl swipe & lock screen artwork fix",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.69-b69/Lgerkino-v2.7.69-b69.ipa",
-          "size": 38349373,
-          "sha256": "bf6445db678532953d510596c4de87f5d075a5e5e8027d28e3bf58fbc7329f6c",
           "minOSVersion": "16.0"
         }
       ],
