@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.93",
+          "buildVersion": "93",
+          "date": "2026-12-25T07:18:57Z",
+          "localizedDescription": "Lgerkino v2.7.93 (Build 93) — GitHub Actions CI Run #93\n• fix(discover,player): use Int votes default and BiliPlayableBundle audioStreams/isDASH fields",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.93-b93/Lgerkino-v2.7.93-b93.ipa",
+          "size": 39714405,
+          "sha256": "b05dde84a7cc479853326d2d745edc243d5ac333a3f9e6071150efa38d0eb2ab",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.90",
           "buildVersion": "90",
           "date": "2026-12-23T06:48:33Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.68-b68/Lgerkino-v2.7.68-b68.ipa",
           "size": 38319030,
           "sha256": "48038a2cbf0e492978469ca44cf0f80ece792ff04e8ee20ed56026d2eec49699",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.66",
-          "buildVersion": "66",
-          "date": "2026-12-17T03:28:15Z",
-          "localizedDescription": "Lgerkino v2.7.66 (Build 66) — GitHub Actions CI Run #66\n• fix(ios): Discover perf/images/layout, Search & player swipe-back, speed HUD & expanded TMDB/Douban shelves",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.66-b66/Lgerkino-v2.7.66-b66.ipa",
-          "size": 37790729,
-          "sha256": "a4bae651edc6da809d1f4dfda046e60c3f77834ea0dc4954b0f23ca3af61f737",
           "minOSVersion": "16.0"
         }
       ],
