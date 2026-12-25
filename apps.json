@@ -25,7 +25,7 @@
           "version": "2.7.96",
           "buildVersion": "96",
           "date": "2026-12-25T10:07:53Z",
-          "localizedDescription": "Lgerkino v2.7.96 (Build 96) — GitHub Actions CI Run #96\n• test(music): rely on isolated checkpointStore default listLoop mode",
+          "localizedDescription": "Lgerkino v2.7.96 (Build 96) — 发现页对称杂志排版重构与顶部导航精修\n\n• 发现页全面对称排版与视觉设计升级：\n  - 首屏焦点改为左右等距全幅画框，内置媒体角标与 01/08 胶片序号，去除右侧残缺露边与重复「立即观看」按钮，整合单一「立即观看 + 想看」操作条\n  - 「流媒体片场」改版为 3×3 建筑铭牌对称矩阵，「策展主题影单」改版为 2×3 带衬线编号水印的对称画册卡片\n  - 「今日番剧」重构为居中分组放送表卡片；榜单栏目改版为「NO.01 榜首特写 + 三列对称精选」；普通与宽画幅片单全面改用对称网格，消除右侧半截裁切\n• 顶部导航栏去重与防漂浮修复：\n  - 精简频道栏为等宽对称 5 频道（精选 / 电影 / 剧集 / 动漫 / 综艺），移除重复的「榜单专题」与设置弹窗内重复类型筛选\n  - 取消频道栏吸顶跟随滚动，去除底部多余分隔横杠与系统导航栏残留，新增顶部状态栏无缝渐变遮罩防止文字重叠",
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.96-b96/Lgerkino-v2.7.96-b96.ipa",
           "size": 39756448,
           "sha256": "88fb7bfaeef282a8a5ed65145ffa6a32ee7ffec7dce445ebce8af8c2255f6ca5",
