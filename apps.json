@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.102",
+          "buildVersion": "102",
+          "date": "2026-12-26T08:21:14Z",
+          "localizedDescription": "Lgerkino v2.7.102 (Build 102) — GitHub Actions CI Run #102\n• 优化动态封面和歌词，新增 FM 推荐选择与歌单，网易云优先搜索默认展示单一匹配并支持展开和翻页",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.102-b102/Lgerkino-v2.7.102-b102.ipa",
+          "size": 39879406,
+          "sha256": "aecbdf543eb4ddf009e7ebcd7eb61f9e931d734ea835e657d92d92cd3f3a843b",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.100",
           "buildVersion": "100",
           "date": "2026-12-26T07:41:22Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.72-b72/Lgerkino-v2.7.72-b72.ipa",
           "size": 38563929,
           "sha256": "9c02106528accc8e34629a6183252127b7bd38ebdfb8a2b76680fea64734978a",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.71",
-          "buildVersion": "71",
-          "date": "2026-12-17T07:03:16Z",
-          "localizedDescription": "Lgerkino v2.7.71 (Build 71) — GitHub Actions CI Run #71\n• perf(music): faster Jay Chou/cross-source playback, full QQ direct lyrics with smooth scrolling & unified local red-heart playlist",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.71-b71/Lgerkino-v2.7.71-b71.ipa",
-          "size": 38458481,
-          "sha256": "c472bb2b23f6b7311f9e722e62f41e98f97b30575280911f8834cdbe3863570a",
           "minOSVersion": "16.0"
         }
       ],
