@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.109",
+          "buildVersion": "109",
+          "date": "2026-12-26T14:17:42Z",
+          "localizedDescription": "Lgerkino v2.7.109 (Build 109) — GitHub Actions CI Run #109\n• 完善影视分集缓存、音乐离线保存、直播与搜索重试、发现筛选、网盘和字幕交互",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.109-b109/Lgerkino-v2.7.109-b109.ipa",
+          "size": 40053572,
+          "sha256": "66db2cedfa8d4bd6baaeefe2cff486012223992121528bd620636522060e1e1e",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.106",
           "buildVersion": "106",
           "date": "2026-12-26T12:43:54Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.75-b75/Lgerkino-v2.7.75-b75.ipa",
           "size": 38807807,
           "sha256": "1ae3c7018995fb86486da9158f0c41150652d11ac87b0c93bf035dcc404a1068",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.74",
-          "buildVersion": "74",
-          "date": "2026-12-18T04:11:58Z",
-          "localizedDescription": "Lgerkino v2.7.74 (Build 74) — GitHub Actions CI Run #74\n• merge: swarm-video-enhance-ffeab980",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.74-b74/Lgerkino-v2.7.74-b74.ipa",
-          "size": 38663017,
-          "sha256": "431d4778c3c8bdc7991a288a8ebd0cb72fb731a90f9024e34b889f944a7e48a7",
           "minOSVersion": "16.0"
         }
       ],
