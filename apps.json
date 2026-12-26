@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.100",
+          "buildVersion": "100",
+          "date": "2026-12-26T07:41:22Z",
+          "localizedDescription": "Lgerkino v2.7.100 (Build 100) — GitHub Actions CI Run #100\n• 精修发现、在看和搜索排版，优化滚动与后台加载，修复选集、续播及离线缓存",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.100-b100/Lgerkino-v2.7.100-b100.ipa",
+          "size": 39839184,
+          "sha256": "33777f3425a1a497f67a265f70d607ed2a1fb4ee00f30351ceff1cfe81086674",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.97",
           "buildVersion": "97",
           "date": "2026-12-25T12:00:49Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.71-b71/Lgerkino-v2.7.71-b71.ipa",
           "size": 38458481,
           "sha256": "c472bb2b23f6b7311f9e722e62f41e98f97b30575280911f8834cdbe3863570a",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.70",
-          "buildVersion": "70",
-          "date": "2026-12-17T06:31:53Z",
-          "localizedDescription": "Lgerkino v2.7.70 (Build 70) — GitHub Actions CI Run #70\n• feat(music): built-in playable free sources (JOOX/NE/Bili), anti-cover matcher, fix JS runtime & plugin manager UI",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.70-b70/Lgerkino-v2.7.70-b70.ipa",
-          "size": 38438716,
-          "sha256": "ec55fd00e4d622febd86537d09db35beed2b0a44d74a4b0bcc3b72052bffd04f",
           "minOSVersion": "16.0"
         }
       ],
