@@ -25,7 +25,7 @@
           "version": "2.7.119",
           "buildVersion": "119",
           "date": "2026-12-27T14:46:44Z",
-          "localizedDescription": "Lgerkino v2.7.119 (Build 119) — GitHub Actions CI Run #119\n• 为 iOS 模拟器构建提供备用 ARM64 运行器和 iOS 26 SDK 选择",
+          "localizedDescription": "Lgerkino 2.7.119\n• 在「在看」快捷栏和「发现」顶部打开「想看」，支持搜索完整列表、查看详情和左滑移除。\n• 改进弱网下的海报重试、片单保留与分页，修复 B 站搜索、评论和互动状态串片。\n• 优化 iOS 26 锁屏动态封面生成与明暗主题，修复音乐解析中暂停、清空队列后恢复的问题。\n• 修复暂停后切换内核或画质自动播放、续播记录清理、弹幕与字幕分集匹配，改进直播订阅切换。\n• 加强云端备份校验与网盘凭证保护，修复想看同步遗漏和重复参数引发的闪退。",
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.119-b119/Lgerkino-v2.7.119-b119.ipa",
           "size": 40134789,
           "sha256": "1eabcdfcde259ad6e0f2b6cad6a0cc00b0797d1e0c0fe00054d6e8d6a1cd0e8d",
