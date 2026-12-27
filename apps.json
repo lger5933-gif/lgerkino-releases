@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.113",
+          "buildVersion": "113",
+          "date": "2026-12-27T07:49:36Z",
+          "localizedDescription": "Lgerkino v2.7.113 (Build 113) — GitHub Actions CI Run #113\n• 适配小屏缓存筛选，增加暂停进度和文字操作按钮，完善批量缓存、轮播与歌词体验",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.113-b113/Lgerkino-v2.7.113-b113.ipa",
+          "size": 40063129,
+          "sha256": "c43ce8a37eeac943fbcb447fb9bd3e30a924408da09158528a24968bba73c42f",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.111",
           "buildVersion": "111",
           "date": "2026-12-27T07:13:34Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.78-b78/Lgerkino-v2.7.78-b78.ipa",
           "size": 39095020,
           "sha256": "1ca9f7fc71c34a8599152ce6dcb79ff551f92e51ed05b97619d81d5b970ed335",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.77",
-          "buildVersion": "77",
-          "date": "2026-12-22T03:23:39Z",
-          "localizedDescription": "Lgerkino v2.7.77 (Build 77) — GitHub Actions CI Run #77\n• fix(ci): split EditorialFilmReelPullIndicator body for Swift 5.10 type-checker",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.77-b77/Lgerkino-v2.7.77-b77.ipa",
-          "size": 39051581,
-          "sha256": "af3b90d9f7bdab73b911e111531a0d146f7e2a505cc24d8da91c3d7870bca468",
           "minOSVersion": "16.0"
         }
       ],
