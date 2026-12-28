@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.127",
+          "buildVersion": "127",
+          "date": "2026-12-28T02:15:33Z",
+          "localizedDescription": "Lgerkino v2.7.127 (Build 127) — GitHub Actions CI Run #127",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.127-b127/Lgerkino-v2.7.127-b127.ipa",
+          "size": 40226913,
+          "sha256": "3c624aa5dbcf0419847a35c11e5decb2b5486bf774a89112ec01dcab99e6da05",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.124",
           "buildVersion": "124",
           "date": "2026-12-28T01:27:45Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.93-b93/Lgerkino-v2.7.93-b93.ipa",
           "size": 39714405,
           "sha256": "b05dde84a7cc479853326d2d745edc243d5ac333a3f9e6071150efa38d0eb2ab",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.90",
-          "buildVersion": "90",
-          "date": "2026-12-23T06:48:33Z",
-          "localizedDescription": "Lgerkino v2.7.90 (Build 90) — GitHub Actions CI Run #90",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.90-b90/Lgerkino-v2.7.90-b90.ipa",
-          "size": 39255968,
-          "sha256": "7563fd848c94ec9898a11fa35e7a7ba80a52df3b7d9380fd93bd277f2f148dde",
           "minOSVersion": "16.0"
         }
       ],
