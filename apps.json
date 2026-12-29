@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.144",
+          "buildVersion": "144",
+          "date": "2026-12-29T03:47:56Z",
+          "localizedDescription": "Lgerkino v2.7.144 (Build 144) — GitHub Actions CI Run #144\n• 音乐播放页只留播放暂停，保留滑动切歌，精简玻璃工具面板并增强全屏小字对比度",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.144-b144/Lgerkino-v2.7.144-b144.ipa",
+          "size": 40181356,
+          "sha256": "b1564e557b89e0028fb7e2cf8a841bbde971a3e327462e7a0dcb165b287e8615",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.143",
           "buildVersion": "143",
           "date": "2026-12-29T02:59:10Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.102-b102/Lgerkino-v2.7.102-b102.ipa",
           "size": 39879406,
           "sha256": "aecbdf543eb4ddf009e7ebcd7eb61f9e931d734ea835e657d92d92cd3f3a843b",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.100",
-          "buildVersion": "100",
-          "date": "2026-12-26T07:41:22Z",
-          "localizedDescription": "Lgerkino v2.7.100 (Build 100) — GitHub Actions CI Run #100\n• 精修发现、在看和搜索排版，优化滚动与后台加载，修复选集、续播及离线缓存",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.100-b100/Lgerkino-v2.7.100-b100.ipa",
-          "size": 39839184,
-          "sha256": "33777f3425a1a497f67a265f70d607ed2a1fb4ee00f30351ceff1cfe81086674",
           "minOSVersion": "16.0"
         }
       ],
