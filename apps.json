@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.147",
+          "buildVersion": "147",
+          "date": "2026-12-29T12:40:30Z",
+          "localizedDescription": "Lgerkino v2.7.147 (Build 147) — GitHub Actions CI Run #147\n• 优化启动、玻璃导航、音乐切歌与跨源搜索，改进歌词和进度条，修复字幕同步、翻译和切集串轨",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.147-b147/Lgerkino-v2.7.147-b147.ipa",
+          "size": 40256471,
+          "sha256": "817381a3245705d18dcf3131991548dca01b4a94bdbffe3558956efe6a824f68",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.146",
           "buildVersion": "146",
           "date": "2026-12-29T07:54:55Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.106-b106/Lgerkino-v2.7.106-b106.ipa",
           "size": 39924425,
           "sha256": "6626e635f0c4d7b95a12da1b4f235cea1ad56038edeaf584d13150d7a7344a73",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.103",
-          "buildVersion": "103",
-          "date": "2026-12-26T09:17:58Z",
-          "localizedDescription": "Lgerkino v2.7.103 (Build 103) — GitHub Actions CI Run #103\n• 移除歌词局部暗框，优化动态封面横屏排版和长歌词，重排在看续播、B站与片库入口",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.103-b103/Lgerkino-v2.7.103-b103.ipa",
-          "size": 39857112,
-          "sha256": "b9efe02d173fe0983923b191f6061bf21565ba3821c9e571dde6a30f602b3a52",
           "minOSVersion": "16.0"
         }
       ],
