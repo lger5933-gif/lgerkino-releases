@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.146",
+          "buildVersion": "146",
+          "date": "2026-12-29T07:54:55Z",
+          "localizedDescription": "Lgerkino v2.7.146 (Build 146) — GitHub Actions CI Run #146\n• 加快启动、切页、切歌和跨源搜索，优化玻璃选栏、逐字歌词及倍速弹幕，修复切歌误触和播放进度卡顿",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.146-b146/Lgerkino-v2.7.146-b146.ipa",
+          "size": 40213289,
+          "sha256": "4d7bf9a34a883c24cd5381970377108add77dee15f232de2d55c9ab180495485",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.144",
           "buildVersion": "144",
           "date": "2026-12-29T03:47:56Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.103-b103/Lgerkino-v2.7.103-b103.ipa",
           "size": 39857112,
           "sha256": "b9efe02d173fe0983923b191f6061bf21565ba3821c9e571dde6a30f602b3a52",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.102",
-          "buildVersion": "102",
-          "date": "2026-12-26T08:21:14Z",
-          "localizedDescription": "Lgerkino v2.7.102 (Build 102) — GitHub Actions CI Run #102\n• 优化动态封面和歌词，新增 FM 推荐选择与歌单，网易云优先搜索默认展示单一匹配并支持展开和翻页",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.102-b102/Lgerkino-v2.7.102-b102.ipa",
-          "size": 39879406,
-          "sha256": "aecbdf543eb4ddf009e7ebcd7eb61f9e931d734ea835e657d92d92cd3f3a843b",
           "minOSVersion": "16.0"
         }
       ],
