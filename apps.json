@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.149",
+          "buildVersion": "149",
+          "date": "2026-12-30T08:10:53Z",
+          "localizedDescription": "Lgerkino v2.7.149 (Build 149) — GitHub Actions CI Run #149\n• 将锁屏呼吸调为两秒周期，验证视频首帧与预览色彩一致性",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.149-b149/Lgerkino-v2.7.149-b149.ipa",
+          "size": 40204059,
+          "sha256": "b579559b2da39ce29ff91ecd88c35560b172935c5ed0b30ba5704d6def048604",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.147",
           "buildVersion": "147",
           "date": "2026-12-29T12:40:30Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.109-b109/Lgerkino-v2.7.109-b109.ipa",
           "size": 40053572,
           "sha256": "66db2cedfa8d4bd6baaeefe2cff486012223992121528bd620636522060e1e1e",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.106",
-          "buildVersion": "106",
-          "date": "2026-12-26T12:43:54Z",
-          "localizedDescription": "Lgerkino v2.7.106 (Build 106) — GitHub Actions CI Run #106\n• 修复智能补帧与渲染，补齐内嵌投屏、画中画、弹幕和续播，新增播放诊断并降低重复渲染与高刷开销",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.106-b106/Lgerkino-v2.7.106-b106.ipa",
-          "size": 39924425,
-          "sha256": "6626e635f0c4d7b95a12da1b4f235cea1ad56038edeaf584d13150d7a7344a73",
           "minOSVersion": "16.0"
         }
       ],
