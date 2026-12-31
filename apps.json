@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.153",
+          "buildVersion": "153",
+          "date": "2026-12-31T14:19:21Z",
+          "localizedDescription": "Lgerkino v2.7.153 (Build 153) — GitHub Actions CI Run #153\n• 新增 iPad Air 5 外放和 AirPods Pro 2 专用调音，支持同片段三轮盲听、按设备记忆偏好与本地逐曲自适应均衡",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.153-b153/Lgerkino-v2.7.153-b153.ipa",
+          "size": 40328159,
+          "sha256": "9d0db9f99bc2c6510c1dba672f1b5f8cce04bcb75dc5a69bfb5213f328846e42",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.152",
           "buildVersion": "152",
           "date": "2026-12-31T13:08:52Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.116-b116/Lgerkino-v2.7.116-b116.ipa",
           "size": 40079023,
           "sha256": "c999c4d414fd6def6ff79b8308063472a4a1884a73bafd99bb69b553ce6f8c14",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.113",
-          "buildVersion": "113",
-          "date": "2026-12-27T07:49:36Z",
-          "localizedDescription": "Lgerkino v2.7.113 (Build 113) — GitHub Actions CI Run #113\n• 适配小屏缓存筛选，增加暂停进度和文字操作按钮，完善批量缓存、轮播与歌词体验",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.113-b113/Lgerkino-v2.7.113-b113.ipa",
-          "size": 40063129,
-          "sha256": "c43ce8a37eeac943fbcb447fb9bd3e30a924408da09158528a24968bba73c42f",
           "minOSVersion": "16.0"
         }
       ],
