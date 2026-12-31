@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.150",
+          "buildVersion": "150",
+          "date": "2026-12-31T12:36:17Z",
+          "localizedDescription": "Lgerkino v2.7.150 (Build 150) — GitHub Actions CI Run #150\n• 优化全应用按压、滑动和长列表，隔离进度拖动，按需驱动音乐时钟与弹幕刷新",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.150-b150/Lgerkino-v2.7.150-b150.ipa",
+          "size": 40225177,
+          "sha256": "5ddd49450f5e22865dbd49a939f9852a23c4e3b74f03b07e9563fbd3373f716f",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.149",
           "buildVersion": "149",
           "date": "2026-12-30T08:10:53Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.111-b111/Lgerkino-v2.7.111-b111.ipa",
           "size": 40060870,
           "sha256": "4ea80581453ed77961dfa2e66dbf7f825cf9ff4a805e7e5d0022eed9508d85a0",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.109",
-          "buildVersion": "109",
-          "date": "2026-12-26T14:17:42Z",
-          "localizedDescription": "Lgerkino v2.7.109 (Build 109) — GitHub Actions CI Run #109\n• 完善影视分集缓存、音乐离线保存、直播与搜索重试、发现筛选、网盘和字幕交互",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.109-b109/Lgerkino-v2.7.109-b109.ipa",
-          "size": 40053572,
-          "sha256": "66db2cedfa8d4bd6baaeefe2cff486012223992121528bd620636522060e1e1e",
           "minOSVersion": "16.0"
         }
       ],
