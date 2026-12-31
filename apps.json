@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.152",
+          "buildVersion": "152",
+          "date": "2026-12-31T13:08:52Z",
+          "localizedDescription": "Lgerkino v2.7.152 (Build 152) — GitHub Actions CI Run #152\n• 音乐实时调音上线，新增五段均衡、五种预设、自定声场、原声对比和峰值保护，优化在线音质与缓存选择",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.152-b152/Lgerkino-v2.7.152-b152.ipa",
+          "size": 40277092,
+          "sha256": "aab7b7c3dbad2b227dffe37d1bcb344a8074a31064a0880b136ab9d6986e4e7d",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.150",
           "buildVersion": "150",
           "date": "2026-12-31T12:36:17Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.113-b113/Lgerkino-v2.7.113-b113.ipa",
           "size": 40063129,
           "sha256": "c43ce8a37eeac943fbcb447fb9bd3e30a924408da09158528a24968bba73c42f",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.111",
-          "buildVersion": "111",
-          "date": "2026-12-27T07:13:34Z",
-          "localizedDescription": "Lgerkino v2.7.111 (Build 111) — GitHub Actions CI Run #111\n• 完善离线批量管理与分片缓存，优化轮播、搜索和歌词动效，验证快速暂停恢复与重启",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.111-b111/Lgerkino-v2.7.111-b111.ipa",
-          "size": 40060870,
-          "sha256": "4ea80581453ed77961dfa2e66dbf7f825cf9ff4a805e7e5d0022eed9508d85a0",
           "minOSVersion": "16.0"
         }
       ],
