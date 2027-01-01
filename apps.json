@@ -22,6 +22,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.7.154",
+          "buildVersion": "154",
+          "date": "2027-01-01T03:27:58Z",
+          "localizedDescription": "Lgerkino v2.7.154 (Build 154) — GitHub Actions CI Run #154\n• 重调五种听感，增强低频力度和人声层次，分频拓宽声场，iPad Air 5 与 AirPods Pro 2 可独立切换风格并保留完整盲听偏好",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.154-b154/Lgerkino-v2.7.154-b154.ipa",
+          "size": 40331158,
+          "sha256": "06efc26fdb2760f8d4531163060c42c80230ba3a7cd6fcb02feaad7ea7f47c31",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.7.153",
           "buildVersion": "153",
           "date": "2026-12-31T14:19:21Z",
@@ -159,16 +169,6 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.119-b119/Lgerkino-v2.7.119-b119.ipa",
           "size": 40134789,
           "sha256": "1eabcdfcde259ad6e0f2b6cad6a0cc00b0797d1e0c0fe00054d6e8d6a1cd0e8d",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.116",
-          "buildVersion": "116",
-          "date": "2026-12-27T10:19:51Z",
-          "localizedDescription": "Lgerkino v2.7.116 (Build 116) — GitHub Actions CI Run #116\n• 统一影视卡片排版，优化发现轮播、播放器与锁屏动态封面，增加横竖屏预览测试",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lger5933-gif/lgerkino-releases/releases/download/v2.7.116-b116/Lgerkino-v2.7.116-b116.ipa",
-          "size": 40079023,
-          "sha256": "c999c4d414fd6def6ff79b8308063472a4a1884a73bafd99bb69b553ce6f8c14",
           "minOSVersion": "16.0"
         }
       ],
